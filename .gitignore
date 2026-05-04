@@ -1,0 +1,21 @@
+# Virtual environment
+.venv/
+
+# Output (generated images)
+output/
+
+# Input PDFs (user data, not source code)
+input/*.pdf
+
+# Claude Code
+.claude/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+Thumbs.db
+Desktop.ini
+.DS_Store
